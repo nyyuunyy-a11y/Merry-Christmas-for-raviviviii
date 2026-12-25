@@ -1,0 +1,46 @@
+/* TAMANHO DOS BISCOITOS */
+#quiz img.biscoito {
+    display: block !important;
+    position: absolute !important;
+    width: 30px !important;
+    min-width: 30px !important;
+    max-width: 30px !important;
+    height: auto !important;
+    max-height: none !important;
+    object-fit: contain !important;
+    z-index: 5 !important;
+}
+
+#quiz img.biscoito-1 {
+    top: 180px !important;
+    left: 8px !important;
+}
+
+#quiz img.biscoito-2 {
+    bottom: 80px !important;
+    right: 8px !important;
+}
+
+@media (max-width: 600px) {
+    #quiz img.biscoito {
+        width: 24px !important;
+        min-width: 24px !important;
+        max-width: 24px !important;
+    }
+}
+.cup-container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 35px auto 25px;
+}
+
+.cup-image {
+    display: block;
+    width: 240px;
+    max-width: 65vw;
+    height: auto;
+    object-fit: contain;
+    margin: 0 auto;
+}
